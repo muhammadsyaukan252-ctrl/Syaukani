@@ -1,65 +1,122 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Portofolio modern web developer." />
-
-  <title>Portofolio Modern</title>
-
-  <link rel="stylesheet" href="../navbar/style.css" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Formulir pendaftaran.">
+    <title>Formulir Pendaftaran | Muhammad Syaukani Audadi</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/form.css">
 </head>
-
 <body>
+    <a class="lewati" href="#daftar">Lewati ke formulir</a>
 
-<form>
+    <header class="topbar">
+        <div class="topbar-isi">
+            <a class="merek" href="../index.html">Syaukani</a>
+            <nav aria-label="Menu utama">
+                <ul class="menu">
+                    <li><a href="../index.html#info-pribadi">Informasi Pribadi</a></li>
+                    <li><a href="../index.html#pendidikan">Riwayat Pendidikan</a></li>
+                    <li><a href="../index.html#keahlian">Keahlian</a></li>
+                    <li><a href="../index.html#proyek">Karya/Projek</a></li>
+                    <li><a href="../index.html#kontak">Kontak</a></li>
+                    <li class="dropdown">
+                        <button type="button" class="dropdown-tombol" aria-haspopup="true">Tugas</button>
+                        <ul class="submenu">
+                            <li><a href="../lat_css.html">Latihan CSS</a></li>
+                            <li><a href="formulir_pendaftaran.html" aria-current="page">Formulir Pendaftaran</a></li>
+                        </ul>
+                    </li>
+                    <li><a class="cta" href="#daftar">Daftar Sekarang!</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
 
-  <label for="nama" >Nama:</label>
-  <input type="text" id="nama" name="nama" placeholder="Tulis nama kamu" required>
-  <label for="email" >Email:</label>
-  <input type="email" id= "email" name="email" placeholder="email@contoh.com">
-  <label for="password" >Password:</label>
-  <input type="password" id="password" name="password">
-  <p><strong>Jenis Kelamin:</strong></p> <!-- Simple text label -->
-  <input type="radio" id="pria" name="gender" value="laki-laki"> 
-  <label for="pria">Laki-laki</label>
-  <input type="radio" id="wanita" name="gender" value="perempuan">
-  <label for="wanita">Perempuan</label>
-  <p>Hobi:</p>
-  <input type="checkbox" id="baca" name="hobi" value="membaca">
-  <label for="baca">Membaca</label>
-    <input type="checkbox" id="olahraga" name="hobi" value="olahraga">
-        <label for="olahraga">Olahraga</label>
-    <p><label for="kota">Kota:</label></p>
-    <select id="kota" name="kota">
-    <option value="">-- Pilih Kota --</option>
-    <option value="jakarta">Jakarta</option>
-    <option value="bandung">Bandung</option>
-    <option value="surabaya">Surabaya</option>
-    </select>
-    <label for="usia" >Usia:</label>
-  <input type="number" id="usia" name="usia" min="0" max="120"step="5" >
-     <label for="tanggal_lahir" >Tanggal Lahir:</label>
-  <input type="date" id="tanggal_lahir" name="tanggal_lahir">
+    <main class="form-halaman">
+        <div class="wrap">
+            <h1>Formulir Pendaftaran</h1>
+            <p class="lede">Isi data diri di bawah ini, lalu tekan Daftar.</p>
 
-    <label for="foto" >Foto 3x2 :</label>
-  <input type="file" id="foto" name="foto" accept=".jpg,.png,.pdf" >
+            <form id="daftar" class="form-kartu" action="#" method="POST">
+                <label for="nama">Nama:</label>
+                <input type="text" id="nama" name="nama" placeholder="Tulis nama kamu" required autocomplete="name">
 
+                <div class="baris-dua">
+                    <div>
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" placeholder="email@contoh.com" autocomplete="email">
+                    </div>
+                    <div>
+                        <label for="password">Password:</label>
+                        <input type="password" id="password" name="password" autocomplete="new-password">
+                    </div>
+                </div>
 
-<label for="fav-color">Warna Favorit Anda:</label>
-<input type="color" id="fav-color" name="favorite_color">
+                <p class="judul-grup"><strong>Jenis Kelamin:</strong></p>
+                <div class="pilihan">
+                    <label class="pil" for="pria"><input type="radio" id="pria" name="gender" value="laki-laki"> Laki-laki</label>
+                    <label class="pil" for="wanita"><input type="radio" id="wanita" name="gender" value="perempuan"> Perempuan</label>
+                </div>
 
-<label>Total Bayar:</label>
-<input type="number" value="150000" disabled>
-<!-- ❌ Tidak dikirim ke server (system calculate) -->
+                <p class="judul-grup"><strong>Hobi:</strong></p>
+                <div class="pilihan">
+                    <label class="pil" for="baca"><input type="checkbox" id="baca" name="hobi" value="membaca"> Membaca</label>
+                    <label class="pil" for="olahraga"><input type="checkbox" id="olahraga" name="hobi" value="olahraga"> Olahraga</label>
+                </div>
 
-<!-- BAYAR (readonly setelah hitung) -->
-<label>Jumlah Bayar:</label>
-<input type="number" name="jumlah_bayar" value="150000" readonly>
-<!-- ✅ Dikirim: jumlah_bayar=150000 -->
+                <label for="kota">Kota:</label>
+                <select id="kota" name="kota">
+                    <option value="">-- Pilih Kota --</option>
+                    <option value="jakarta">Jakarta</option>
+                    <option value="bandung">Bandung</option>
+                    <option value="surabaya">Surabaya</option>
+                </select>
 
-<button type="reset">Hapus</button>
-<button type="submit">Daftar</button>
-</form>
+                <div class="baris-dua">
+                    <div>
+                        <label for="usia">Usia:</label>
+                        <input type="number" id="usia" name="usia" min="0" max="120" step="1">
+                    </div>
+                    <div>
+                        <label for="tanggal_lahir">Tanggal Lahir:</label>
+                        <input type="date" id="tanggal_lahir" name="tanggal_lahir">
+                    </div>
+                </div>
+
+                <label for="foto">Foto 3x2:</label>
+                <input type="file" id="foto" name="foto" accept=".jpg,.png,.pdf">
+
+                <label for="fav-color">Warna Favorit Anda:</label>
+                <input type="color" id="fav-color" name="favorite_color">
+
+                <div class="baris-dua">
+                    <div>
+                        <label for="total">Total Bayar:</label>
+                        <input type="number" id="total" value="150000" disabled>
+                        <!-- Tidak dikirim ke server (dihitung sistem) -->
+                    </div>
+                    <div>
+                        <label for="jumlah_bayar">Jumlah Bayar:</label>
+                        <input type="number" id="jumlah_bayar" name="jumlah_bayar" value="150000" readonly>
+                        <!-- Dikirim: jumlah_bayar=150000 -->
+                    </div>
+                </div>
+
+                <div class="tombol-form">
+                    <button type="reset">Hapus</button>
+                    <button type="submit">Daftar</button>
+                </div>
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Muhammad Syaukani Audadi. Semua hak dilindungi.</p>
+    </footer>
 </body>
 </html>
