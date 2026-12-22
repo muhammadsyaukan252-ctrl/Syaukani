@@ -2,134 +2,170 @@
 <html lang="id">
 <head>
     <meta charset="UTF-8">
-    <meta name="description" content="Portofolio pribadi Muhammad Syaukani Audadi - Deskripsi singkat tentang diri dan karya.">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portofolio pribadi Muhammad Syaukani Audadi, mahasiswa Teknik Informatika.">
     <meta property="og:title" content="Muhammad Syaukani Audadi">
-    <meta property="og:image" content="lokasi-foto.jpg">
+    <meta property="og:image" content="images/Image.jpeg">
     <title>Muhammad Syaukani Audadi</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+    <a class="lewati" href="#konten">Lewati ke konten</a>
 
-    <header>
-        <h1>Muhammad Syaukani Audadi</h1>
+    <header class="topbar">
+        <div class="topbar-isi">
+            <a class="merek" href="#info-pribadi">Syaukani</a>
+            <nav aria-label="Menu utama">
+                <ul>
+                    <li><a href="#info-pribadi">Informasi Pribadi</a></li>
+                    <li><a href="#pendidikan">Riwayat Pendidikan</a></li>
+                    <li><a href="#keahlian">Keahlian</a></li>
+                    <li><a href="#proyek">Karya/Projek</a></li>
+                    <li><a href="#kontak">Kontak</a></li>
+                    <li><a href="lat_css.html">Latihan CSS</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
 
-    <nav>
-        <ul>
-            <li><a href="#info-pribadi">Informasi Pribadi</a></li>
-            <li><a href="#pendidikan">Riwayat Pendidikan</a></li>
-            <li><a href="#keahlian">Keahlian</a></li>
-            <li><a href="#proyek">Karya/Projek</a></li>
-            <li><a href="#kontak">Kontak</a></li>
-            <li><a href="lat_css.html">Kumpulan Tugas</a></li>
-        </ul>
-    </nav>
-
-    <main>
-        <section id="info-pribadi">
-            <h2>Informasi Pribadi</h2>
-            <p>Halo, saya Muhammad Syaukani Audadi.</p>
-            <img src="images/Image.jpeg" alt="Foto profil Muhammad Syaukani Audadi" width="200">
+    <main id="konten">
+        <section id="info-pribadi" class="hero">
+            <div class="wrap hero-grid">
+                <div class="hero-teks">
+                    <h1>Muhammad Syaukani Audadi</h1>
+                    <p class="sapaan">Halo, saya Syaukani. Mahasiswa Teknik Informatika yang sedang belajar membangun website dan aplikasi.</p>
+                    <p class="aksi">
+                        <a class="tombol tombol-terang" href="#proyek">Lihat karya</a>
+                        <a class="tombol tombol-garis" href="#kontak">Hubungi saya</a>
+                    </p>
+                    <dl class="fakta">
+                        <div><dt>Program studi</dt><dd>Teknik Informatika</dd></div>
+                        <div><dt>Kampus</dt><dd>Universitas Mayasari Bakti</dd></div>
+                        <div><dt>Asal sekolah</dt><dd>SMKN 2 Tasikmalaya</dd></div>
+                    </dl>
+                </div>
+                <figure class="foto">
+                    <img src="images/portofolio.jpeg" alt="Foto profil Muhammad Syaukani Audadi" width="644" height="971">
+                </figure>
+            </div>
         </section>
 
-        <section id="pendidikan">
-            <h2></h2>
-            <table>
-                <caption>Riwayat Pendidikan</caption>
-                <thead>
-                    <tr>
-                        <th>ASAL SEKOLAH</th>
-                        <th>JURUSAN</th>
-                        <th>TAHUN</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td>MTs. Ar - Rahmah</td>
-                        <td>-</td>
-                        <td>2019-2022</td>
-                    </tr>
-                    <tr>
-                        <td>SMKN 2 Tasikmalaya</td>
-                        <td>DPIB</td>
-                        <td>2022 - 2025</td>
-                    </tr>
-                </tbody>
-                <tfoot>
-                    <tr>
-                        <td colspan="3">Pendidikan yang relevan dengan bidang yang saya tekuni.</td>
-                    </tr>
-                </tfoot>
-            </table>
+        <section id="pendidikan" class="bagian">
+            <div class="wrap">
+                <h2>Pendidikan</h2>
+                <table>
+                    <caption>Riwayat Pendidikan</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Asal sekolah</th>
+                            <th scope="col">Jurusan</th>
+                            <th scope="col">Tahun</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td data-label="Asal sekolah">MTs. Ar-Rahmah</td>
+                            <td data-label="Jurusan">-</td>
+                            <td data-label="Tahun">2019 - 2022</td>
+                        </tr>
+                        <tr>
+                            <td data-label="Asal sekolah">SMKN 2 Tasikmalaya</td>
+                            <td data-label="Jurusan">DPIB</td>
+                            <td data-label="Tahun">2022 - 2025</td>
+                        </tr>
+                        <tr>
+                            <td data-label="Asal sekolah">Universitas Mayasari Bakti</td>
+                            <td data-label="Jurusan">Teknik Informatika</td>
+                            <td data-label="Tahun">2025 - sekarang</td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <td colspan="3">Pendidikan yang relevan dengan bidang yang saya tekuni.</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
         </section>
 
-        <p></p>
-      
-        <section id="keahlian">>
-            <h2>Daftar Keahlian</h2>
-            <ul>
-                <li>Sepak Bola</li>
-                <li>Futsal</li>
-                <li>Badminton</li>
-            </ul>
+        <section id="keahlian" class="bagian pita">
+            <div class="wrap">
+                <h2>Daftar Keahlian</h2>
+                <ul class="keahlian">
+                    <li><strong>Sepak Bola</strong><span>Olahraga tim di lapangan besar.</span></li>
+                    <li><strong>Futsal</strong><span>Olahraga tim di lapangan dalam ruangan.</span></li>
+                    <li><strong>Badminton</strong><span>Olahraga raket, main tunggal atau ganda.</span></li>
+                </ul>
+            </div>
         </section>
 
-        <section id="proyek">
-            <h2>Karya / Projek</h2>
-            <article>
-                <h3>Proyek Website Portofolio</h3>
-                <p>Deskripsi singkat tentang proyek ini.</p>
-                <img src="images/images.jfif" alt="Screenshot dari proyek website portofolio">
-                <br>
-                <a href="https://www.codewithrandom.com/category/html/" target="_blank">Lihat Proyek</a>
-            </article>
-            <article>
-                <h3>Proyek Aplikasi Mobile</h3>
-                <p>Deskripsi singkat tentang aplikasi mobile yang saya buat.</p>
-                <iframe src="https://youtu.be/-8WFVqadxgM?list=PLImJ3umGjxdD3ov2lwg0SM5rxz5v9FjOf" width="560" height="315" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-            </article>
+        <section id="proyek" class="bagian">
+            <div class="wrap">
+                <h2>Karya / Projek</h2>
+                <div class="proyek-grid">
+                    <article>
+                        <img src="images/images.jfif" alt="Tampilan proyek website portofolio" width="299" height="168">
+                        <div class="proyek-isi">
+                            <h3>Proyek Website Portofolio</h3>
+                            <p>Halaman portofolio pribadi yang dibuat dengan HTML dan CSS.</p>
+                            <a class="tautan" href="https://www.codewithrandom.com/category/html/" target="_blank" rel="noopener">Lihat proyek</a>
+                        </div>
+                    </article>
+                    <article>
+                        <iframe src="https://www.youtube.com/embed/-8WFVqadxgM?list=PLImJ3umGjxdD3ov2lwg0SM5rxz5v9FjOf" title="Video proyek aplikasi mobile" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                        <div class="proyek-isi">
+                            <h3>Proyek Aplikasi Mobile</h3>
+                            <p>Video tentang aplikasi mobile yang saya buat.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
         </section>
 
-        <section id="kontak">
-            <h2>Form Kontak</h2>
-            <form action="#" method="POST">
-                <fieldset>
-                    <legend>Kontak Saya</legend>
-                    <label for="nama">Nama:</label>
-                    <input type="text" id="nama" name="nama" required minlength="3" maxlength="50">
+        <section id="kontak" class="bagian pita">
+            <div class="wrap kontak-grid">
+                <div>
+                    <h2>Kontak</h2>
+                    <p class="lede">Punya saran atau pertanyaan? Isi formulir ini dan saya akan membacanya.</p>
+                </div>
+                <form action="#" method="POST">
+                    <fieldset>
+                        <legend>Kirim pesan</legend>
 
-                    <label for="email">Email:</label>
-                    <input type="email" id="email" name="email" required>
+                        <label for="nama">Nama</label>
+                        <input type="text" id="nama" name="nama" required minlength="3" maxlength="50" autocomplete="name">
 
-                    <label for="nomor">Nomor Telepon:</label>
-                    <input type="tel" id="nomor" name="nomor" required>
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required autocomplete="email">
 
-                    <label for="pesan">Pesan:</label>
-                    <textarea id="pesan" name="pesan" required minlength="10"></textarea>
+                        <label for="nomor">Nomor telepon</label>
+                        <input type="tel" id="nomor" name="nomor" required autocomplete="tel">
 
-                    <label>
-                        <input type="checkbox" name="persetujuan" required>
-                        Saya setuju dengan syarat dan ketentuan.
-                    </label>
+                        <label for="pesan">Pesan</label>
+                        <textarea id="pesan" name="pesan" required minlength="10"></textarea>
 
-                    <label>
-                        <input type="radio" name="jenis-kontak" value="saran" required> Saran
-                    </label>
-                    <label>
-                        <input type="radio" name="jenis-kontak" value="pertanyaan" required> Pertanyaan
-                    </label>
+                        <div class="pilihan">
+                            <label class="pil"><input type="radio" name="jenis-kontak" value="saran" required> Saran</label>
+                            <label class="pil"><input type="radio" name="jenis-kontak" value="pertanyaan" required> Pertanyaan</label>
+                        </div>
 
-                    <button type="submit">Kirim Pesan</button>
-                </fieldset>
-            </form>
+                        <label class="setuju">
+                            <input type="checkbox" name="persetujuan" required>
+                            Saya setuju dengan syarat dan ketentuan.
+                        </label>
+
+                        <button type="submit">Kirim pesan</button>
+                    </fieldset>
+                </form>
+            </div>
         </section>
     </main>
 
     <footer>
-        <p>&copy; 2025 Muhammad Syaukani Audadi. Semua hak dilindungi.</p>
+        <p>&copy; 2026 Muhammad Syaukani Audadi. Semua hak dilindungi.</p>
     </footer>
-
 </body>
 </html>
-
