@@ -44,10 +44,33 @@ a { color: inherit; }
     display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; padding: .85rem 0;
 }
 .merek { font-family: var(--font-judul); font-weight: 800; font-size: 1.35rem; color: #fff; text-decoration: none; letter-spacing: -.01em; }
-.topbar ul { list-style: none; display: flex; gap: 1.4rem; overflow-x: auto; white-space: nowrap; scrollbar-width: none; }
-.topbar ul::-webkit-scrollbar { display: none; }
-.topbar ul a { color: rgba(255,255,255,.82); text-decoration: none; font-weight: 500; font-size: .98rem; padding: .3rem 0; border-bottom: 2px solid transparent; transition: color .2s, border-color .2s; }
-.topbar ul a:hover { color: #fff; border-bottom-color: var(--sun); }
+.topbar ul { list-style: none; }
+.topbar .menu { display: flex; align-items: center; flex-wrap: wrap; gap: .4rem 1.4rem; }
+.topbar .menu > li > a, .topbar .dropdown-tombol {
+    color: rgba(255,255,255,.82); text-decoration: none; font-weight: 500; font-size: .98rem; padding: .3rem 0;
+    border-bottom: 2px solid transparent; transition: color .2s, border-color .2s;
+}
+.topbar .menu > li > a:hover, .topbar .dropdown-tombol:hover, .topbar .dropdown:focus-within .dropdown-tombol { color: #fff; border-bottom-color: var(--sun); }
+
+/* Dropdown "Tugas" */
+.dropdown { position: relative; }
+.topbar .dropdown-tombol { font-family: inherit; margin: 0; background: none; border-radius: 0; border-width: 0 0 2px; border-style: solid; cursor: pointer; }
+.topbar .dropdown-tombol:hover { background: none; }
+.dropdown-tombol::after {
+    content: ""; display: inline-block; width: .42em; height: .42em; margin-left: .5rem; translate: 0 -2px;
+    border: solid currentColor; border-width: 0 2px 2px 0; rotate: 45deg;
+}
+.submenu {
+    position: absolute; top: 100%; left: 0; min-width: 14rem; display: none; padding: .4rem;
+    background: var(--deep); border: 1px solid rgba(255,255,255,.18); border-radius: 12px; box-shadow: 0 14px 32px rgba(0,0,0,.28);
+}
+.dropdown:hover .submenu, .dropdown:focus-within .submenu { display: block; }
+.submenu a { display: block; padding: .6rem .9rem; border-radius: 8px; color: #fff; text-decoration: none; }
+.submenu a:hover { background: rgba(255,255,255,.12); }
+
+/* Tombol CTA */
+.topbar .menu > li > a.cta { background: var(--sun); color: var(--ink); font-weight: 700; padding: .5rem 1.1rem; border-radius: 999px; border-bottom: 0; transition: background-color .2s; }
+.topbar .menu > li > a.cta:hover { background: #ffd883; color: var(--ink); }
 
 /* ===== Hero ===== */
 .hero { position: relative; background: var(--deep); color: #fff; overflow: hidden; }
@@ -151,7 +174,6 @@ footer { background: var(--ink); color: rgba(255,255,255,.8); text-align: center
     .keahlian, .proyek-grid, .kontak-grid { grid-template-columns: 1fr; }
     .kontak-grid { gap: 1.5rem; }
     .topbar-isi { flex-direction: column; align-items: flex-start; gap: .4rem; }
-    .topbar ul { max-width: 100%; }
 }
 @media (max-width: 600px) {
     .bagian { padding: 3.5rem 0; }
